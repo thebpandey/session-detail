@@ -4,6 +4,28 @@ All notable changes to this skill are documented here.
 
 ---
 
+## [3.0.0] - 2026-09-29
+
+### Added
+- Codex support with the actual `CODEX_THREAD_ID`, file-first delivery, and Windows PowerShell/POSIX recovery guidance.
+- Recovery records for decisions, corrections, failed attempts, validation, tracker IDs, lane ownership, exact artifact versions, separate commit/push/deployment state, deferred prompts, and cross-machine prerequisites.
+- A linked `references/recovery.md` resource and Codex installation/update instructions.
+- Human-authorized milestone archives without creating a timer or background automation.
+
+### Changed
+- Incrementals require verified same-thread identity, a verified covered conversation position, and sufficient evidence. Missing or compacted boundaries produce a full archive; timestamps and sequence numbers alone are insufficient.
+- Archive filenames use observed timestamps and exclusive creation. Codex defaults to a private directory outside the repository; repository destinations require explicit approval and an existing verified ignore rule.
+- Installed skill hash/revision and source provenance are recorded. The base upstream commit is not misrepresented as the installed release.
+- Archives remove private customer/transaction facts as well as secrets, with separate excerpt and whole-archive privacy checks.
+- The output still has exactly two top-level tagged sections. An archive is a recovery record, not new execution or release authority.
+
+### Compatibility
+- Claude.ai, Claude Code skill invocation, and Cowork remain described in the shared skill.
+- The legacy `claude-code/session-detail.md` slash command is unchanged. Its older storage/checkpoint behavior does not implement the 3.0 skill workflow; the README labels this distinction.
+- No session archive, project evidence, credential, hook, installer, or runtime dependency is included in this release.
+
+---
+
 ## [1.2.0] - 2026-08-20
 
 ### Security
