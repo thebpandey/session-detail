@@ -6,6 +6,7 @@ metadata:
   local-revision: codex-windows-recovery-20260929
   upstream-repository: thebpandey/session-detail
   upstream-commit: db7e3299ce17684d2c15ac8cb9e2d83eaa55b34d
+  intended_model: opus
 ---
 
 # Session Detail
