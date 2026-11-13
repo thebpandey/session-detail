@@ -94,3 +94,7 @@ The shared [SKILL.md](SKILL.md) describes Claude.ai and Cowork file/chat deliver
 The separately packaged [legacy Claude Code slash command](claude-code/session-detail.md) remains unchanged for existing users. It uses its older `_sessions/` and checkpoint workflow. It does **not** implement the 3.0 skill's identity, storage, or recovery rules. Use the shared skill when you need this release's workflow; the slash command is not a Codex installer or command.
 
 See [CHANGELOG.md](CHANGELOG.md) for release history. This repository contains reusable instructions only; it contains no session archives or project-specific recovery data.
+
+---
+
+Built by [Bhaskar Pandey](https://www.bhaskarpandey.com).
