@@ -97,4 +97,4 @@ See [CHANGELOG.md](CHANGELOG.md) for release history. This repository contains r
 
 ---
 
-Built by [Bhaskar Pandey](https://www.bhaskarpandey.com).
+Case study: [Session Detail on bhaskarpandey.com](https://www.bhaskarpandey.com/work/session-detail). Built by [Bhaskar Pandey](https://www.bhaskarpandey.com), AI & Automation Solutions Engineer.
